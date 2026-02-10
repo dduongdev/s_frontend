@@ -1,0 +1,82 @@
+.post-card {
+    padding: 12px 24px;
+    background-color: #181818;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 16px;
+    position: relative;
+}
+
+.post-card__author-avatar {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.post-card__content, .post-card__actions {
+    grid-column: 2 / 2;
+}
+
+.post-card__author-avatar-wrapper {
+    width: 40px;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    grid-row: 1 / span 2;
+}
+
+.post-card__author-name,
+.post-card__content,
+.post-card__actions {
+    text-align: left;
+}
+
+.post-card__author-name {
+    font-weight: 600;
+}
+
+.post-card__author-username {
+    color: #888888;
+    grid-column: 2 / 2;
+    text-align: left;
+}
+
+.post-card__created-at {
+    font-weight: 100;
+    font-size: 16px;
+    color: #777777;
+}
+
+.post-card__content {
+    grid-column: 2 / span 3;
+}
+
+.post-card__more-options {
+    position: absolute;
+    right: 24px;
+    top: 12px;
+    width: 32px;
+    height: 20px;
+}
+
+.post-card__actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.post-card__actions > button {
+    min-width: 44px;
+    height: 30px;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 0px 4px;
+    justify-content: center;
+}
+
+.post-card__count {
+    color: #cccccc;
+    font-size: 12px;
+}

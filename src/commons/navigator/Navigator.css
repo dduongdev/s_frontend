@@ -6,6 +6,7 @@
     top: 0;
     left: 0;
     bottom: 0;
+    z-index: 1000;
 }
 
 .s-logo {
@@ -22,12 +23,12 @@
 }
 
 .nav-item {
-    width: 60px;
+    width: 52px;
     aspect-ratio: 1 / 1;
     display: flex;
     justify-content: center;
     align-items: center;
-    font-size: 36px;
+    font-size: 32px;
     color: #4d4d4d;
 }
 
