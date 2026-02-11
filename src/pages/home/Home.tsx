@@ -14,18 +14,46 @@ function HomePage() {
       post: null,
       authorUsername: "dduongdev",
       sharesCount: 10,
-      media: [
+      medias: [
         {
           id: 1,
           url: "https://picsum.photos/600/400?random=1",
-          type: "image",
+          type: "IMAGE",
           order: 1,
+          width: 1920,
+          height: 1080
         },
         {
           id: 2,
           url: "https://picsum.photos/600/400?random=2",
-          type: "image",
+          type: "IMAGE",
           order: 2,
+          width: 1920,
+          height: 1080
+        },
+        {
+          id: 3,
+          url: "https://picsum.photos/600/400?random=3",
+          type: "IMAGE",
+          order: 3,
+          width: 1920,
+          height: 1080
+        },
+        {
+          id: 4,
+          url: "https://picsum.photos/600/400?random=4",
+          type: "IMAGE",
+          order: 4,
+          width: 1920,
+          height: 1080
+        },
+        {
+          id: 4,
+          url: "https://picsum.photos/600/400?random=4",
+          type: "IMAGE",
+          order: 4,
+          width: 1920,
+          height: 1080
         },
       ],
     },
@@ -40,12 +68,14 @@ function HomePage() {
       post: null,
       authorUsername: "frontenddev",
       sharesCount: 3400,
-      media: [
+      medias: [
         {
           id: 3,
-          url: "https://sample-videos.com/video321/mp4/720/big_buck_bunny_720p_1mb.mp4",
-          type: "video",
+          url: "https://www.youtube.com/watch?v=ebso7TAe0lM",
+          type: "VIDEO",
           order: 1,
+          width: 1920,
+          height: 1080
         },
       ],
     },

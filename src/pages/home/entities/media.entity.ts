@@ -1,6 +1,8 @@
 export interface Media {
     id: number;
     url: string;
-    type: 'image' | 'video';
+    type: 'IMAGE' | 'VIDEO';
     order: number;
+    width: number;
+    height: number;
 }

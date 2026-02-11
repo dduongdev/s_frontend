@@ -3,8 +3,9 @@ import { IoIosHeartEmpty } from "react-icons/io";
 import { FaRegComment } from "react-icons/fa6";
 import { IoShareOutline } from "react-icons/io5";
 import { FaEllipsisH } from "react-icons/fa";
-import { transformToShortenedTime } from '../../../helpers/time.transformer';
-import { transformToShorttenedDisplayedNumber } from '../../../helpers/number.transformer';
+import { transformToShortenedTime } from '../../../transformers/time.transformer';
+import { transformToShorttenedDisplayedNumber } from '../../../transformers/number.transformer';
+import MediaBox from './MediaBox';
 
 function PostCard({ post }) {
     return <>
@@ -38,6 +39,7 @@ function PostCard({ post }) {
             <button className='post-card__more-options'>
                 <FaEllipsisH />
             </button>
+            <MediaBox className={"post-card__media-box"} medias={post.medias} />
         </div>
     </>
 }

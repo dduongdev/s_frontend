@@ -11,5 +11,5 @@ export interface Post {
     reactionsCount: number;
     sharesCount: number;
     commentsCount: number;
-    media: Media[];
+    medias: Media[];
 }

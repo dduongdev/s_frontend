@@ -1,5 +1,6 @@
 import HomePage from "../../pages/home/Home"
 import Navigator from "../navigator/Navigator"
+import PageColumn from "../PageColumn"
 import "./Layout.css"
 
 function Layout() {
@@ -7,7 +8,9 @@ function Layout() {
         <div className="layout">
             <Navigator />
             <div className="main">
-                <HomePage />
+                <PageColumn children={
+                    <HomePage />
+                } />
             </div>
         </div>
     </>

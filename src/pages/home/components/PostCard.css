@@ -80,3 +80,10 @@
     color: #cccccc;
     font-size: 12px;
 }
+
+.post-card__media-box {
+    grid-column: 2 / span 3;
+    grid-row: 4 / 4;
+    display: flex;
+    margin-top: 8px;
+}
